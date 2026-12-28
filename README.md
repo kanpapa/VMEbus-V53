@@ -7,7 +7,7 @@ This repository contains documentation and sources for running DENSAN's V53 VME 
 ![DVE-V53/12](images/DVE-V53-12-board1.jpg)
 
 Please refer to my blog for more information.  
-https://kanpapa.com/2026/01/v53-vme-system-1.html
+https://kanpapa.com/tags/dve-v53.html
 
 ### Block Diagram
 
@@ -25,12 +25,9 @@ https://kanpapa.com/2026/01/v53-vme-system-1.html
   * [blink](blink)
     * A uPD71055 PPI test program.
 
-* Monitor program
+### Monitor program
   * [monitor](monitor)
     * Monitor program for the V53 CPU.
-
-* [images](images)
-  * Board photos and images.
 
 ## DVE-554 SIO(Serial I/O) board
 
