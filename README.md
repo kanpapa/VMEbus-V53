@@ -9,7 +9,11 @@ This repository contains documentation and sources for running DENSAN's V53 VME 
 Please refer to my blog for more information.  
 https://kanpapa.com/2026/01/v53-vme-system-1.html
 
-* Hardware test programs
+### Block Diagram
+
+![Block Diagram](v53_cpu_board_block_diagram.svg)
+
+### Hardware test programs
   * [hello_world](hello_world)
     * A program to continuously send a single character to the serial port.
   * [echo_back](echo_back)
